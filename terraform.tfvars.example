@@ -1,0 +1,21 @@
+# Example Terraform Variables File
+# Copy this file to prod.tfvars, test.tfvars, etc. and fill in your values
+# DO NOT commit the actual .tfvars files - they are in .gitignore
+
+# SSH Key Pair Name
+# key_name = "your-key-name"
+
+# AWS Region
+# region = "us-east-1"
+
+# VPC CIDR Block
+# vpc_cidr = "10.0.0.0/16"
+
+# Project Name (used for resource naming)
+# project_name = "YOUR-PROJECT-NAME"
+
+# Instance Type for EC2 instances
+# instance_type = "t2.micro"
+
+# AMI ID for EC2 instances (Amazon Linux 2)
+# ami_id = "ami-0341d95f75f311023"
